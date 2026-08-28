@@ -1,0 +1,35 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+
+# Java build output and packaged artifacts
+out/
+bin/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Tool caches and generated files
+.gradle/
+.kotlin/
+.apt_generated/
+nbbuild/
+nbdist/
+nbproject/private/
+dist/
+
+# Operating-system and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
